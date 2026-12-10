@@ -419,6 +419,7 @@ No agent? No problem. Browse the skills, copy the configs, run the scripts. MIT 
 | [vercel-deployments](infrastructure/platforms/vercel-deployments/) | Preview and production web app deployments |
 | [convex-backend](infrastructure/platforms/convex-backend/) | Realtime managed backend with typed functions |
 | [firebase-app-platform](infrastructure/platforms/firebase-app-platform/) | Firebase auth, data, functions, and hosting |
+| [floo-platform](infrastructure/platforms/floo-platform/) | Agent-managed hosting, Postgres, auth, jobs, and storage via MCP |
 
 ### Local AI Infrastructure
 | Skill | Description |
